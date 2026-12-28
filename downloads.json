@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "modpack": {
-    "version": "1.6.1",
+    "version": "1.6.2",
     "public": true,
     "minecraft": "1.21.1",
     "loader": "Fabric",
     "prism": {
-      "file": "Bakumon-Official-1.6.1.zip",
-      "url": "https://github.com/canikou/Bakumon-Assets/releases/download/modpack-1.6.1/Bakumon-Official-1.6.1.zip",
-      "size": 742034521,
-      "sha256": "d13f4ae9556a7cd9077080e466225e9b62e003f3c0cfa02206767789b9273e5f"
+      "file": "Bakumon-Official-1.6.2.zip",
+      "url": "https://github.com/canikou/Bakumon-Assets/releases/download/modpack-1.6.2/Bakumon-Official-1.6.2.zip",
+      "size": 741296419,
+      "sha256": "93dec5e3149f48b7317c8584465271463e0c618d73597a70b3f0148793ef81ff"
     },
     "legacy": {
-      "file": "Bakumon-Legacy-1.6.1.zip",
-      "url": "https://github.com/canikou/Bakumon-Assets/releases/download/modpack-1.6.1/Bakumon-Legacy-1.6.1.zip",
-      "size": 741940785,
-      "sha256": "b4dc6d717a84d0d179ffebd259d5f532533dca6ea07f88a4b521d94c2d09ac84"
+      "file": "Bakumon-Legacy-1.6.2.zip",
+      "url": "https://github.com/canikou/Bakumon-Assets/releases/download/modpack-1.6.2/Bakumon-Legacy-1.6.2.zip",
+      "size": 741202633,
+      "sha256": "35e90109c45aa5ede25f80800ef6ecf122fcda62fa617586fcc258862981c36c"
     }
   },
   "resourcepack": {
